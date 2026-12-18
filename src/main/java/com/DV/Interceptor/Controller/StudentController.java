@@ -13,6 +13,8 @@ public class StudentController {
 
     @PostMapping
     public ResponseEntity<String> Create(){
+
+        System.out.println("controller called");
         return ResponseEntity.ok("Student created");
     }
 }
