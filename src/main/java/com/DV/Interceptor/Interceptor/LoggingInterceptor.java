@@ -52,6 +52,8 @@ public class LoggingInterceptor implements HandlerInterceptor {
             HttpServletResponse response,
             Object handler,
             Exception ex) {
+
+        System.out.println(response.getStatus());
         System.out.println("Request Completed");
     }
 }
