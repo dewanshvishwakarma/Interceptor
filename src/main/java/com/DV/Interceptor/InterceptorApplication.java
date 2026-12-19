@@ -12,5 +12,4 @@ public class InterceptorApplication {
 
         System.out.println("lets start learning the Intercepter in spring");
 	}
-
 }
